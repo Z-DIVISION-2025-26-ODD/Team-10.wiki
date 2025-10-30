@@ -1,4 +1,4 @@
-ESTABLISHING FUNCTIONS 
+## ESTABLISHING FUNCTIONS 
 |SL.NO|FUNCTIONS FROM USER PERSPECTIVE|FUNCTIONS FROM DESIGNER PERSPECTIVE|
 |-----|-------------------------------|-----------------------------------|
 |1 | Auto open/close in rain or sunlight | Automatic mechanism control|
@@ -10,7 +10,7 @@ ESTABLISHING FUNCTIONS
 |7 | Smartrphone connectionn | Asthetic and ergonomic design|
 |8 | Should not flip in strong wind | Energy efficiency|
 
-MORPHOLOGICAL CHART
+## MORPHOLOGICAL CHART
 |SL.NO|SUBFUNCTIONS|MEANS1|MEANS2|MEANS3|MEANS4|
 |-----|------------|------|------|------|------|
 |1 | DETECT WEATHER CONDITION | Moisture sensor | humidity sensor | Light sensor (LDR) sensor | Temprature sensor|
