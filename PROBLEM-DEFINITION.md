@@ -1,4 +1,6 @@
-## Question and answers 
+## NEED STATEMENT 
+The project aims to design and develop an AUTOMATIC UMBRELLA SYSTEM for commercial use (Hotels , caffes and outdoor stalls) that can protect people from sudden rain or extreme sunlight without manual effort.
+## Questions and answers 
 |SL. NO|QUESTIONS|ANSWERS|OBJECTIVE|FUNCTION|CONSTRAINT|
 |------|---------|-------|---------|--------|----------|
 |1|What is the use of automatic umbrella?|Instant hands-free protection from rain and sunlight|Yes|---|---| 
