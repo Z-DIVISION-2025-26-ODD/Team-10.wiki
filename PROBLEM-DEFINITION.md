@@ -37,3 +37,8 @@ The project aims to design and develop an AUTOMATIC UMBRELLA SYSTEM for commerci
 |4| Umbrella should be weatherproof, rustfree and durable |
 ### Problem definition version 1 
 Design a stationary automatic umbrella with rain , sunlight sensors and wind force resistance. It should pe powered by solar energy with a battery backup. Umbrella should be weatherproof, rust-free and durable.
+
+## Identifying Constraints
+|SL NO|CONSTRAINTS|
+|-----|----------|
+|1|Budget Rs 4000-5000|
