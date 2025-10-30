@@ -38,7 +38,24 @@ The project aims to design and develop an AUTOMATIC UMBRELLA SYSTEM for commerci
 ### Problem definition version 1 
 Design a stationary automatic umbrella with rain , sunlight sensors and wind force resistance. It should pe powered by solar energy with a battery backup. Umbrella should be weatherproof, rust-free and durable.
 
-## Identifying Constraints
+## Identify Constraints
 |SL NO|CONSTRAINTS|
 |-----|----------|
 |1|Budget Rs 4000-5000|
+|2|The structure should withstand wind speeds up to 60km/hr without damage |
+|3|the system should have a battery backup of at least 8 hours with a minimum solar recharge capacity of 10W|
+|4|The total weight of the umbrella setup should not exceed 5kg for easy installation and handling |
+### Problem definition version 2
+Design an automatic umbrella in the budget of 4000 to 5000 rupees , which can withstand wind speed of 60km/hr . It should have a battery backup of at least 8 hours and should weigh around 5kgs.
+## Establish function 
+|SL No|Functions|
+|-----|---------|
+|1|Provide protection from rain and sunlight for commercial setup|
+|2|open automatically during rain and extreme sunlight without manual effort|
+|3|Close automatically in the absence (after) rain and sunlight |
+|4|Withstand strong wind without inversion or damage |
+|5|Provide illumination or reflective visibility during night time operation |
+
+## Problem definition version 3 
+To design a stationary automatic Umbrella equipped with rain and sunlight sensors and wind resistance . it should be powered by solar energy with a rechargeable battery backup , and must be weatherproof , rust-free , and durable . the system should withstand wind speeds up to 60km/hour , provide a battery backup of 8 hours, and weigh approximately 5kg . the budget should be in the range of 4000 to 5000 Rs .
+The umbrella should provide protection from sunlight in commercial setups , and should open automatically during rain or extreme sunlight , and close automatically when this conditions subside , it must withstand strong winds without inversion or damage and provide illumination or reflective visibility during night time operation . 
