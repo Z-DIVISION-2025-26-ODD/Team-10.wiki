@@ -20,3 +20,16 @@
 |5 | WIND FORCE RESISTANCE | Double canopy design | Flexible carbon - fiber ribs | Aerodynamic shape | Auto - lock wind vent|
 |6 | USER COMFORT AND SAFETY | Slip - proof handle | Rounded tips safety caps | Auto-lock while folding | Reflective design (ensuring safety during night time walks )|
 
+## FUNCTION TREE
+<img width="1520" height="825" alt="Function tree" src="https://github.com/user-attachments/assets/ef1839d2-acb5-4dd8-bec7-4ac3273b1d67" />
+
+
+## FUNCTION CLUSTERING
+
+<img width="1191" height="655" alt="FUNCTION CLUSTERING" src="https://github.com/user-attachments/assets/5d2f4b44-b92c-480e-b491-ccd7af07f094" />
+
+## SUB SYSTEM
+1) Detection unit subsystem
+2) Canopy movement unit
+3) Indication unit 
+4) Power unit
