@@ -15,5 +15,13 @@ The research work work focuses on a sensor based automatic umbrella that opens a
 It is a journal paper discussing the design and working of smart umbrella using automation and renewable energy for better efficiency. The journal tells us about how the system automates auto opening and closing of the umbrella. It tells us about how the inclusion of additional sensors and detectors have made the product more convenient.
 
 
+##Information collected by various tables 
+|SL.No|Electrical components |Mechanical components |Mechanism/working principle identified|Links|
+|-----|----------------------|----------------------|--------------------------------------|-----|
+|1| Solar panel| Locking mechanism|The locking mechanism in an automatic umbrella primarily uses a spring-biased pin (or hook/latch) system that engages with specific apertures or notches in the umbrella's shaft to hold it securely in the open or closed position. A push-button mechanism in the handle disengages this pin to trigger the automatic action|https://www.madeumbrella.com/news/view_970.html|
+|2| Microcontroller| Spring Loaded mechanism|The spring-loaded mechanism in an automatic umbrella works by using the stored potential energy in highly tensioned springs to provide the force needed for rapid opening and, in "fully automatic" models, closing of the canopy. A locking mechanism holds this energy in check until the user presses a release button.| https://schirmmacher.eu/umbrella-opening-mechanisms|
+|3| Switch/push button| Motorized Actuation|A motorized automatic umbrella uses an electric motor controlled by a circuit board to convert rotational motion into the linear force required to open and close the canopy structure. This is typically achieved through a system of gears, a screw rod/nut mechanism, or a pulley/rope system that raises and lowers the umbrella's runner (the sliding part on the shaft).|https://scispace.com/pdf/design-and-calculations-of-an-automated-umbrella-3k986c8jsx.pdf|
+|4| Battery| Drive unit and clutch|The drive unit and clutch mechanism work together to control the release and storage of spring energy, enabling the one-touch automatic opening and closing operation while providing a safety mechanism to prevent the umbrella from snapping back unexpectedly.| https://www.quora.com/How-does-a-clutch-work-in-an-automatic-transmission
+|5| Relay/Motor Driver| Ribs and Stretchers| the ribs and stretchers form a dynamic linkage system that works in conjunction with a powerful central spring and a sliding runner to open and close the canopy automatically when a button is pressed.| https://iopscience.iop.org/article/10.1088/1361-665X/ada07c|
 
 
