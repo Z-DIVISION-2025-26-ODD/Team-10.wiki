@@ -16,8 +16,4 @@ It is a journal paper discussing the design and working of smart umbrella using 
 
 
 
-The Electrical, Electronic and Mechanical Devices used in automatic umbrella:
-1)Electrical: Battery, DC Motors, Power switch, Wires/conductors, Charging port.
-2)Electronic: Microcontroller, Buzzer/LED Indicators, Realy/Motor Driver.
-3)Mechanical: Ribs and Stretches, Spring Mechanism, Linkage joints and Canopy fabric.
 
