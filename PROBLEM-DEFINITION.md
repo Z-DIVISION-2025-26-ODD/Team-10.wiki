@@ -29,3 +29,11 @@ The project aims to design and develop an AUTOMATIC UMBRELLA SYSTEM for commerci
 |8| Budget Constrain for small vendors | Try to keep the overall cost within Rs4000 to Rs5000|
 
 ## Identifying Client's Objective
+|SL No.|Objectives|
+|------|----------|
+|1| Umbrella should be fully automatic with rain and sunlight sensors |
+|2| umbrella should be stationary with strong wind force resistance|
+|3| Umbrella should be powered by solar energy with battery backup|
+|4| Umbrella should be weatherproof, rustfree and durable |
+### Problem definition version 1 
+Design a stationary automatic umbrella with rain , sunlight sensors and wind force resistance. It should pe powered by solar energy with a battery backup. Umbrella should be weatherproof, rust-free and durable.
