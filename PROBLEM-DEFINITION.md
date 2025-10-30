@@ -16,7 +16,7 @@ The project aims to design and develop an AUTOMATIC UMBRELLA SYSTEM for commerci
 |11 | Is there any limitations about size or weight | It should be compact and light enough to carry eaisly|----|Yes|---|
 
 ## Basic Survey and Requirements  
-|Sl.no|Observation from surveys|Requirements|
+|SL.no|Observation from surveys|Requirements|
 |-----|------------------------|------------|
 |1| Weather conditions are unpredictable (sudden rain or heat)|Umbrella should open and close automatically using sensors|
 |2| Vendors and Cafe owners have limited space| Umbrella should be stationary and compact in design |
@@ -27,4 +27,4 @@ The project aims to design and develop an AUTOMATIC UMBRELLA SYSTEM for commerci
 |7| Night-time stalls and cafes need visibility| Reflective or LED strip design for safety and aesthetics |
 |8| Budget Constrain for small vendors | Try to keep the overall cost within Rs4000 to Rs5000|
 
-
+## Identifying Client's Objective
