@@ -19,3 +19,4 @@
 |4 | OPENING AND CLOSING MECHANISM | Servo motor | Gear motor | Pneumatic actuator | Spring-assisted mechanism|
 |5 | WIND FORCE RESISTANCE | Double canopy design | Flexible carbon - fiber ribs | Aerodynamic shape | Auto - lock wind vent|
 |6 | USER COMFORT AND SAFETY | Slip - proof handle | Rounded tips safety caps | Auto-lock while folding | Reflective design (ensuring safety during night time walks )|
+
