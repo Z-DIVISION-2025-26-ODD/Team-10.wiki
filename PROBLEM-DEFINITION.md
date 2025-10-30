@@ -56,6 +56,6 @@ Design an automatic umbrella in the budget of 4000 to 5000 rupees , which can wi
 |4|Withstand strong wind without inversion or damage |
 |5|Provide illumination or reflective visibility during night time operation |
 
-## Problem definition version 3 
+###  Problem definition version 3 
 To design a stationary automatic Umbrella equipped with rain and sunlight sensors and wind resistance . it should be powered by solar energy with a rechargeable battery backup , and must be weatherproof , rust-free , and durable . the system should withstand wind speeds up to 60km/hour , provide a battery backup of 8 hours, and weigh approximately 5kg . the budget should be in the range of 4000 to 5000 Rs .
 The umbrella should provide protection from sunlight in commercial setups , and should open automatically during rain or extreme sunlight , and close automatically when this conditions subside , it must withstand strong winds without inversion or damage and provide illumination or reflective visibility during night time operation . 
