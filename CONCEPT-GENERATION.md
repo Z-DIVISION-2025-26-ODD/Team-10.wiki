@@ -1,4 +1,4 @@
-## ESTABLISHING FUNCTIONS 
+![alt](url)## ESTABLISHING FUNCTIONS 
 |SL.NO|FUNCTIONS FROM USER PERSPECTIVE|FUNCTIONS FROM DESIGNER PERSPECTIVE|
 |-----|-------------------------------|-----------------------------------|
 |1 | Auto open/close in rain or sunlight | Automatic mechanism control|
