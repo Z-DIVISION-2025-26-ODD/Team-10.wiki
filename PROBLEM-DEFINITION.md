@@ -14,6 +14,7 @@ The project aims to design and develop an AUTOMATIC UMBRELLA SYSTEM for commerci
 |9 | What should be the functions | Automatic opening , closing and wind force resistance|----|Yes|---|
 |10 | What type of material is used to make an automatic umbrella | It is made up of polyester or nylon|Yes|---|---|
 |11 | Is there any limitations about size or weight | It should be compact and light enough to carry eaisly|----|Yes|---|
+|12 | Which design modification would most likely improve energy efficiency?| Using a more efficient motor and lightweight frame|Yes|---|---|
 
 ## Basic Survey and Requirements  
 |SL.no|Observation from surveys|Requirements|
