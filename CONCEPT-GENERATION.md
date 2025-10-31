@@ -37,7 +37,6 @@
 ## Design 1 
 ![alt](url)
 ![1000010154](https://github.com/user-attachments/assets/5
-## Design 2
 ![1000010196](https://github.com/user-attachments/assets/49c4da1a-09cc-403f-8af7-f72f508b02bd)
 ![1000010154](https://github.com/user-attachments/assets/a096f623-06be-4448-aed3-e4b936e9b897)
 8ecebb4-e567-4f75-9421-812c258c788c)
