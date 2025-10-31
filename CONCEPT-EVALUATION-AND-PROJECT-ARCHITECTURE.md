@@ -3,7 +3,7 @@
 |---------|-------|--------|--------|--------|--------|--------|
 | SAFETY | 9 | 0 | - | +' | +' | DATUM|
 | EASY TO USE | 9 | 0 | +' | +' | 0 | DATUM|
-| COST | 8 | +' | 0 | - | +' | DATUM|
+| COST | 8 | +' | 0 | - | -| DATUM|
 | QUICK RESPONSE | 8 | -- | 0 | +' | -- | DATUM|
 | ENERGY EFFICIENCY | 9 | -- | - | +' | 0 | DATUM|
 | Score(+) | _ | 8 | 9 | 35 | 17 | 0|
