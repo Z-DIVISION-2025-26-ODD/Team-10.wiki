@@ -33,3 +33,8 @@
 2) Canopy movement unit
 3) Indication unit 
 4) Power unit
+
+## DESIGN 1
+![WhatsApp Image 2025-10-31 at 9 41 58 AM](https://github.com/user-attachments/assets/5e8dfd69-5f02-4391-9c89-df188fc069e4)
+
+
