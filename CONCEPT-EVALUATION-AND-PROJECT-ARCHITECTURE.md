@@ -14,3 +14,8 @@
 ## JUSTIFICATIONS FOR SCORE GIVEN
 |Design No|Objective|Score Allocated|Justification for the Score|
 |---------|---------|---------------|---------------------------|
+|1| Safety|
+|2| Easy to use|
+|3| Cost|
+|4| Quick Response|
+|5| Energy Efficiency|
