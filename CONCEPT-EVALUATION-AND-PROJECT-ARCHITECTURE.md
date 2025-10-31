@@ -11,3 +11,6 @@
 | TOTAL | _ | -26 | -9 | 27 | 1 | 0| 
 |   |   |   |   |   |   |  
 
+## JUSTIFICATIONS FOR SCORE GIVEN
+|Design No|Objective|Score Allocated|Justification for the Score|
+|---------|---------|---------------|---------------------------|
