@@ -1,2 +1,3 @@
 ## PUGH CHART 
 |OBJECTIVE|WEIGHTS|
+|---------|-------|
