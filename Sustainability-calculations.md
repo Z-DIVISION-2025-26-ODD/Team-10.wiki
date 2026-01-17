@@ -43,10 +43,3 @@ Total Embodied Energy ≈ **0.37 MJ**
 | Mild Steel | 7850 | 240 |
 | Nylon | 1150 | 90 |
 | Foam Board | 30 | 20 |
-
----
-
-## Notes
-
-- This calculation is intended for academic and prototype-level sustainability evaluation.
-- Minor fasteners contribute negligibly to total embodied energy but are included for completeness.
